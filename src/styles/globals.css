@@ -1,0 +1,46 @@
+/* Variables globales */
+:root {
+  /* Colores principales */
+  --bg-primary: #ffffff;
+  --text-primary: #1f2937;
+  
+  /* Colores vibrantes */
+  --primary-blue: #3b82f6;
+  --primary-purple: #8b5cf6;
+  --primary-green: #10b981;
+  --primary-orange: #f59e0b;
+  --primary-pink: #ec4899;
+  --primary-red: #ef4444;
+  
+  /* Colores de fondo */
+  --bg-gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --bg-gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --bg-gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --bg-gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  
+  /* Colores de acento */
+  --accent-yellow: #fbbf24;
+  --accent-cyan: #06b6d4;
+  --accent-indigo: #6366f1;
+  --accent-emerald: #059669;
+  
+  /* Sombras coloridas */
+  --shadow-blue: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
+  --shadow-purple: 0 4px 14px 0 rgba(139, 92, 246, 0.39);
+  --shadow-green: 0 4px 14px 0 rgba(16, 185, 129, 0.39);
+  --shadow-pink: 0 4px 14px 0 rgba(236, 72, 153, 0.39);
+}
+
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
